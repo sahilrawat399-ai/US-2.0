@@ -30,9 +30,9 @@ export function Header({ currentRoute, onNavigate }: HeaderProps) {
         <button
           type="button"
           onClick={() => handleLinkClick('home')}
-          className="font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700"
+          className="font-display text-lg font-bold tracking-tight uppercase text-slate-900 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700"
         >
-          usrepairs.us
+          USREPAIRS LLC
         </button>
 
         {/* Zone 2: 5 concise single-line nav links */}
